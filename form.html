@@ -1,0 +1,78 @@
+<html>
+<head>
+      <title>BOOKING FORM</title>
+      <link rel="stylesheet" href="style2.css">
+	  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+		
+	<h2><center>FLIGHT BOOKING FORM</center></h2>
+		
+	<section class="booking">
+		<form action="ticket.html">
+			<div class="personal">
+				<h2>Personal Details</h2>
+				
+				<label>Name</label>
+				<input type="text" name="name"><br><br>
+				
+				<label>Company</label>
+				<input type="text" name="company"><br><br>
+				
+				<label>Email</label>
+				<input type="text" name="email"><br><br>
+				
+				<label>Phone</label>
+				<input type="number" name="phone"><br><br>
+				
+			</div>
+			
+		<div class="booked">
+				<br><hr><br>
+				
+				<h2>Booking Details</h2>
+				
+				<div class="book">
+				
+					<label>From</label>
+					<input  type="text">
+					
+					<label>To</label>
+					<input type="text">
+					
+					<select  style="background:#000;">
+						<option>Preffered Travel Classes</option>
+						<option>First Class</option>
+						<option>Economy Class</option>
+						<option>Business Class</option>
+					</select>
+					
+					<div class="mem">
+					
+						<h4 style="color:#3399ff;">Number of passengers</h4>
+						
+							<input type="text" value="adult">
+							<input type="text" value="Children(2-11years)">
+							<input type="text" value="Infant(under 2years)">
+					</div>
+				</div>
+				
+				<div class="fare">
+					<h4 style="color:#3399ff;">Select Your Fare</h4>
+					
+					<input type="radio" name="fa">
+					<label>one way</label>
+					<br>
+					<input type="radio" name="fa">
+					<label>round trip</label>
+				</div>
+				
+				
+				<button type="submit">Submit Form</button>
+				<button type="clear">clear Form</button>
+		</div>	
+		</form>
+	</section>
+	
+</body>
+</html>

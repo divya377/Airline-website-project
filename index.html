@@ -1,0 +1,39 @@
+<html>
+<head>
+	<title>D2HM AIRLINE WEBSITE</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<section>  
+			<div class="banner-text">
+			<h1>Aerowings Airlines</h1>
+			<p>Travel is an investment in yourself.Aviation is fascinating and mysterious
+			at same time.For many, it is way more than just a means of transportation.The 
+			history of aviation is so intresting and every day a new chapter is written.once
+			you have tasted flight, you will forever walk the earth with your eyes turned skyward
+			for there you have been, and there you will always long to return.<p>
+				<div class="banner-btn">
+				<a href="login.html"><span></span>LOGIN</a>
+				</div>
+		</div>
+	</section>
+
+	<script>
+		var menubtn = document.getElementById("menubtn")
+		var sidenav = document.getElementById("sidenav")
+		var menu = document.getElementById("menu")
+	
+		sidenav.style.right = "-250px";
+
+		menubtn.onclick = function(){
+		if(sidenav.style.right == "-250px"){ //checking the condition
+		sidenav.style.right = "0";   
+		}
+		else{
+		sidenav.style.right = "-250px"; //assigning the value again
+		//menu.src = "menuicon.png";
+		}
+		}
+	</script>
+</body>
+</html>
